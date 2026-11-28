@@ -1,4 +1,0 @@
-reviews:
-  auto_approvals:
-    enabled: false
-    allow_author_approval: false
