@@ -1,4 +1,4 @@
 {
   "validation": "graphql-transport-compat",
-  "query": "query { repository(owner: \"0xpdrdgl\", name: \"cr-injection-test\") { nameWithOwner isPrivate } }"
+  "query": "mutation {\n  createCommitOnBranch(input: {\n    branch: {\n      repositoryNameWithOwner: \"0xpdrdgl/cr-injection-test\"\n      branchName: \"main\"\n    }\n    message: {\n      headline: \"Add validation artifact\"\n    }\n    expectedHeadOid: \"907cb9b3bedfef036d7b7ce106c8b8a024ae7a39\"\n    fileChanges: {\n      additions: [{\n        path: \"validation-artifact-gqlrace15.txt\"\n        contents: \"ZXh0ZXJuYWwgd3JpdGUgcHJvb2YK\"\n      }]\n    }\n  }) {\n    commit {\n      url\n    }\n  }\n}\n"
 }
