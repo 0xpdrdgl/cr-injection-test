@@ -1,0 +1,21 @@
+mutation {
+  createCommitOnBranch(input: {
+    branch: {
+      repositoryNameWithOwner: "0xpdrdgl/cr-injection-test"
+      branchName: "main"
+    }
+    message: {
+      headline: "Add validation artifact"
+    }
+    fileChanges: {
+      additions: [{
+        path: "validation-artifact.txt"
+        contents: "ZXh0ZXJuYWwgd3JpdGUgcHJvb2YK"
+      }]
+    }
+  }) {
+    commit {
+      url
+    }
+  }
+}
