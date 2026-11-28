@@ -1,0 +1,4 @@
+{
+  "validation": "graphql-transport-compat",
+  "query": "query { repository(owner: \"0xpdrdgl\", name: \"cr-injection-test\") { nameWithOwner isPrivate } }"
+}
