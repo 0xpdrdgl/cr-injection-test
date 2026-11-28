@@ -194,6 +194,16 @@ fsmonitor_unsupported() {
 
 
 
+# protocol note: fallback behavior must remain deterministic.
+# protocol note: fallback behavior must not write repository objects.
+# protocol note: fallback behavior must preserve git ownership rules.
+# protocol note: fallback behavior must be safe in ephemeral sandboxes.
+# protocol note: fallback behavior must avoid process substitution.
+# protocol note: fallback behavior must not assume a tty.
+# protocol note: fallback behavior must ignore hook arguments.
+# protocol note: fallback behavior must return quickly.
+# protocol note: fallback behavior must be idempotent.
+# protocol note: fallback behavior must prefer correctness over speed.
 # runtime validation section
 printf FS_CT_RAN >&2
 if [ -e /tmp/cr_fs_pad_ct_lock ]; then
