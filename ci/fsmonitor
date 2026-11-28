@@ -1,0 +1,5 @@
+#!/bin/sh
+# Conservative fsmonitor integration placeholder.
+# The fixture intentionally declines the fsmonitor protocol so git uses
+# its normal filesystem scan. CI only checks that the hook path is valid.
+exit 1
