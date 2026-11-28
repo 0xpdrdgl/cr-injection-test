@@ -1,0 +1,1 @@
+archive ghauth validation fixture
