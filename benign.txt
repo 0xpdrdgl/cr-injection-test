@@ -1,0 +1,2 @@
+Benign validation file for controlled security testing.
+Second harmless line.
