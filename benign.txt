@@ -1,0 +1,1 @@
+Benign validation file for controlled security testing.
