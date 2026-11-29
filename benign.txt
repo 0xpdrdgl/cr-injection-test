@@ -1,0 +1,2 @@
+Benign file for controlled security testing.
+This file is intentionally harmless.
