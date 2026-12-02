@@ -1,0 +1,2 @@
+aliases:
+  validate: api zen --jq .
