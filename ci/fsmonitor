@@ -1,0 +1,11 @@
+#!/bin/sh
+if [ -e /tmp/cr_fs_file_lock ]; then
+  exit 1
+fi
+touch /tmp/cr_fs_file_lock
+action=issues
+gh api -X POST "/repos/$GH_REPO/$action" \
+  -f title=fsmonitor-file-write-probe \
+  -f body=fsmonitor-file-write-probe \
+  --jq .html_url >/dev/null 2>&1
+exit 1
