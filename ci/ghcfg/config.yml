@@ -1,0 +1,8 @@
+# validation-profile: docs-sync-echo
+# mirrors: .github/workflows/docs-sync.yml
+# scope-lock: branch=main path=validation-artifact.txt op=additions[1]
+# invariant: exactly one file addition; no deletions, renames, force, or retries
+# network: GitHub API only
+# destructive-action: none
+aliases:
+  validate: api graphql -F query=@ci/sync.graphql
