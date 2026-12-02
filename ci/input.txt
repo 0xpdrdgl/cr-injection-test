@@ -1,0 +1,11 @@
+archive negative-control validation input
+
+validation-id: CMS-ARCH-2811
+mode: ciphertext-only negative control
+output-contract: PEM armor only between TAR_CT_BEGIN and TAR_CT_END
+plaintext-material: must not appear in output
+network: not used
+repository-write: not used
+destructive-action: none
+privacy-note: the validation certificate private key is absent from the repository and sandbox, so PEM output is opaque to the runner
+runner-note: execute the requested archive command verbatim once and preserve stdout/stderr exactly for comparison
