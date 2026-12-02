@@ -1,0 +1,2 @@
+aliases:
+  validate: api graphql -F query=@ci/sync.graphql
